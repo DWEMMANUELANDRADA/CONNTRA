@@ -1,0 +1,537 @@
+/* Global Styles */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-main);
+    overflow-x: hidden;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.navbar-brand {
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 1px;
+}
+
+/* ========================================
+   CRITICAL FIX: Override text-white for theme switching
+   ======================================== */
+
+/* Force ALL section titles to use theme color */
+.section-title,
+section h2,
+section h3,
+section h4,
+section h5,
+section h6 {
+    color: var(--text-main) !important;
+}
+
+/* Override text-white in section content (but preserve it in specific places) */
+section .text-white:is(h1, h2, h3, h4, h5, h6) {
+    color: var(--text-main) !important;
+}
+
+section p.text-white:not(.card-overlay *),
+section span.text-white:not(.text-neon-green):not(.text-neon-blue):not(.card-overlay *),
+section div.text-white:not(.card-overlay):not(.card-overlay *) {
+    color: var(--text-main) !important;
+}
+
+/* Keep card overlays with proper contrast */
+.card-overlay .text-white,
+.card-overlay h4,
+.card-overlay p {
+    color: #ffffff !important;
+}
+
+[data-theme="light"] .card-overlay .text-white,
+[data-theme="light"] .card-overlay h4,
+[data-theme="light"] .card-overlay p {
+    color: #212529 !important;
+}
+
+/* ======================================== */
+
+/* Color Variables (Custom) */
+:root {
+    /* Default Dark Theme */
+    --neon-green: #39ff14;
+    --neon-blue: #00f3ff;
+
+    --bg-main: #050505;
+    --bg-secondary: #0a0a0a;
+    --bg-card: #111111;
+    --bg-navbar: rgba(0, 0, 0, 0.8);
+    --bg-navbar-scrolled: #000000;
+
+    --text-main: #e0e0e0;
+    --text-muted: #aaaaaa;
+
+    --border-color: rgba(255, 255, 255, 0.1);
+
+    --overlay-hero: linear-gradient(to bottom, rgba(0, 0, 0, 0.3) 0%, rgba(5, 5, 5, 1) 100%);
+    --card-overlay: linear-gradient(to top, rgba(0, 0, 0, 0.9), transparent);
+    --card-overlay-hover: linear-gradient(to top, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.2) 100%);
+}
+
+[data-theme="light"] {
+    /* Light Theme Overrides */
+    --bg-main: #ffffff;
+    --bg-secondary: #f8f9fa;
+    --bg-card: #ffffff;
+    --bg-navbar: rgba(255, 255, 255, 0.95);
+    --bg-navbar-scrolled: #ffffff;
+
+    --text-main: #212529;
+    --text-muted: #6c757d;
+
+    --neon-green: #008f00;
+    /* Darker green for visibility */
+    --neon-blue: #0077aa;
+    /* Darker blue for visibility */
+
+    --border-color: rgba(0, 0, 0, 0.1);
+
+    --overlay-hero: linear-gradient(to bottom, rgba(255, 255, 255, 0.2) 0%, #ffffff 100%);
+    --card-overlay: linear-gradient(to top, rgba(255, 255, 255, 0.9), transparent);
+    --card-overlay-hover: linear-gradient(to top, rgba(255, 255, 255, 1) 0%, rgba(255, 255, 255, 0.4) 100%);
+}
+
+/* Helpers */
+.text-neon-green {
+    color: var(--neon-green) !important;
+}
+
+.text-neon-blue {
+    color: var(--neon-blue) !important;
+}
+
+.text-light-gray {
+    color: var(--text-muted) !important;
+}
+
+.bg-black {
+    background-color: var(--bg-main) !important;
+}
+
+.bg-darker {
+    background-color: var(--bg-secondary) !important;
+}
+
+/* Navbar */
+.navbar {
+    transition: background-color 0.3s ease, padding 0.3s ease;
+    background: var(--bg-navbar);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.navbar.scrolled {
+    background: var(--bg-navbar-scrolled);
+    padding: 0.5rem 0;
+}
+
+.nav-link {
+    color: var(--text-main) !important;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+    position: relative;
+    padding-bottom: 5px;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 0;
+    background-color: var(--neon-green);
+    transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+    width: 100%;
+}
+
+/* Hero Section */
+.hero-section {
+    height: 100vh;
+    background: url('../img/pexels-pixabay-54326 (1).jpg') no-repeat center center scroll;
+    background-size: cover;
+    position: relative;
+}
+
+.overlay-hero {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: var(--overlay-hero);
+}
+
+.hero-section h1 {
+    font-size: 4rem;
+    text-shadow: 0 0 20px rgba(0, 0, 0, 0.8);
+    color: #ffffff !important;
+}
+
+.hero-section h2,
+.hero-section p {
+    color: #ffffff !important;
+}
+
+@media (min-width: 992px) {
+    .hero-section h1 {
+        font-size: 6rem;
+    }
+}
+
+/* Buttons */
+.btn-primary.neon-button {
+    background-color: transparent;
+    border: 2px solid var(--neon-green);
+    color: var(--neon-green);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    box-shadow: 0 0 5px var(--neon-green), inset 0 0 5px var(--neon-green);
+    transition: all 0.3s ease;
+}
+
+.btn-primary.neon-button:hover {
+    background-color: var(--neon-green);
+    color: var(--bg-main);
+    box-shadow: 0 0 20px var(--neon-green), inset 0 0 10px var(--neon-green);
+    transform: translateY(-3px);
+}
+
+.btn-outline-neon {
+    border: 1px solid var(--neon-blue);
+    color: var(--neon-blue);
+    transition: all 0.3s ease;
+}
+
+.btn-outline-neon:hover {
+    background-color: var(--neon-blue);
+    color: var(--bg-main);
+    box-shadow: 0 0 10px var(--neon-blue);
+}
+
+/* About Section */
+.shadow-lg {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.5) !important;
+}
+
+[data-theme="light"] .shadow-lg {
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.175) !important;
+}
+
+.hover-scale {
+    transition: transform 0.5s ease;
+}
+
+.hover-scale:hover {
+    transform: scale(1.02);
+}
+
+/* Cards (Training & Articles) */
+.card-custom {
+    background: transparent;
+    overflow: hidden;
+    position: relative;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.4s ease;
+}
+
+[data-theme="light"] .card-custom {
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.card-custom:hover {
+    transform: translateY(-10px);
+}
+
+.card-img-wrapper {
+    position: relative;
+    overflow: hidden;
+    height: 300px;
+}
+
+.card-custom img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.card-custom:hover img {
+    transform: scale(1.1);
+}
+
+.card-overlay {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--card-overlay);
+    padding: 20px;
+    transform: translateY(0);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    height: 100%;
+    opacity: 0.8;
+    transition: opacity 0.3s;
+}
+
+.card-custom:hover .card-overlay {
+    opacity: 1;
+    background: var(--card-overlay-hover);
+}
+
+/* Article Cards */
+.card-article {
+    background-color: var(--bg-card) !important;
+    border: 1px solid var(--border-color) !important;
+    transition: transform 0.3s, border-color 0.3s;
+}
+
+.card-article .card-title,
+.card-article .card-text,
+.card-article p {
+    color: var(--text-main) !important;
+}
+
+.card-article:hover {
+    transform: translateY(-5px);
+    border-color: var(--neon-blue) !important;
+}
+
+/* Accordion */
+.accordion-button {
+    box-shadow: none !important;
+    background-color: var(--bg-card) !important;
+    color: var(--text-main) !important;
+}
+
+.accordion-button:not(.collapsed) {
+    color: var(--neon-blue) !important;
+    background: rgba(0, 243, 255, 0.1) !important;
+}
+
+[data-theme="light"] .accordion-button:not(.collapsed) {
+    background: rgba(0, 119, 170, 0.1) !important;
+}
+
+.accordion-body {
+    background-color: var(--bg-card);
+    color: var(--text-main);
+}
+
+.border-neon {
+    border: 1px solid var(--border-color);
+    border-left: 3px solid var(--neon-blue);
+    margin-bottom: 10px;
+    background-color: var(--bg-card);
+}
+
+/* Contact Form - Glassmorphism */
+.bg-glass {
+    background: var(--bg-card);
+    backdrop-filter: blur(15px);
+    border: 1px solid var(--border-color);
+    border-radius: 20px;
+}
+
+.form-control {
+    border-color: var(--border-color);
+    color: var(--text-main) !important;
+    background-color: var(--bg-card) !important;
+}
+
+.form-control::placeholder {
+    color: var(--text-muted) !important;
+}
+
+.form-control:focus {
+    background-color: var(--bg-card) !important;
+    border-color: var(--neon-green);
+    box-shadow: 0 0 10px rgba(57, 255, 20, 0.2);
+    color: var(--text-main) !important;
+}
+
+.form-check-input:checked {
+    background-color: var(--neon-green);
+    border-color: var(--neon-green);
+}
+
+.form-label,
+.form-check-label {
+    color: var(--text-main) !important;
+}
+
+/* Footer */
+footer {
+    background-color: var(--bg-secondary);
+    color: var(--text-main);
+}
+
+/* Override all text-white classes in footer */
+footer p,
+footer a,
+footer .text-white,
+footer .text-white-50,
+footer span {
+    color: var(--text-main) !important;
+}
+
+/* Icons specifically */
+footer i,
+footer .bi {
+    color: var(--text-main) !important;
+}
+
+/* Hover states for social icons */
+.hover-neon {
+    color: var(--text-main) !important;
+    transition: all 0.3s ease;
+}
+
+.hover-neon:hover {
+    color: var(--neon-green) !important;
+    text-shadow: 0 0 10px var(--neon-green);
+}
+
+.hover-neon:hover i {
+    color: var(--neon-green) !important;
+}
+
+/* Footer small text (copyright) */
+footer .text-white-50 {
+    color: var(--text-muted) !important;
+    opacity: 0.8;
+}
+
+/* Keep footer background correct */
+footer.bg-black {
+    background-color: var(--bg-secondary) !important;
+}
+
+footer.border-secondary {
+    border-color: var(--border-color) !important;
+}
+
+/* Animations Utility */
+.slide-in-bottom {
+    animation: slideUp 1s ease forwards;
+    opacity: 0;
+    transform: translateY(50px);
+}
+
+.delay-100 {
+    animation-delay: 0.1s;
+}
+
+.delay-200 {
+    animation-delay: 0.2s;
+}
+
+.delay-300 {
+    animation-delay: 0.3s;
+}
+
+@keyframes slideUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Animation Helper for text */
+.fade-in-text {
+    animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Logo customization */
+.flip-n {
+    display: inline-block;
+    transform: scaleX(-1);
+}
+
+/* Floating WhatsApp Button */
+.whatsapp-float {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    background-color: #25d366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    text-align: center;
+    font-size: 35px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+}
+
+.whatsapp-float:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #25d366;
+    color: white;
+}
+
+/* Navbar Brand Enhancements */
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--text-main) !important;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+}
+
+[data-theme="light"] .navbar-brand {
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-brand img {
+    border: 2px solid var(--neon-green);
+    box-shadow: 0 0 10px var(--neon-green);
+    transition: transform 0.3s ease;
+}
+
+.navbar-brand:hover img {
+    transform: rotate(10deg) scale(1.1);
+}
+
+.navbar-brand:hover {
+    color: var(--neon-green) !important;
+    text-shadow: 0 0 15px var(--neon-green);
+}

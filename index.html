@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CONNTRA - Entrenamiento Deportivo</title>
+
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;700&family=Roboto:wght@300;400;700&display=swap"
+        rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/estilos2.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+        <div class="container">
+            <a class="navbar-brand" href="#inicio">
+                <img src="img/2020-12-21.png" alt="CONNTRA" width="50" height="50"
+                    class="d-inline-block align-text-top rounded-circle">
+                <span>CO<span class="flip-n">N</span>NTRA</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Inicio</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#entrenamiento">Entrenamiento</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#nutricion">Nutrición</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#articulos">Artículos</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+                    <li class="nav-item ms-lg-3">
+                        <button id="themeToggle" class="btn btn-sm btn-outline-light rounded-circle"
+                            aria-label="Toggle Theme">
+                            <i class="bi bi-sun-fill" id="themeIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="inicio" class="hero-section text-center text-white d-flex align-items-center justify-content-center">
+        <div class="overlay-hero"></div>
+        <div class="container position-relative z-1">
+            <h1 class="display-1 fw-bold text-uppercase slide-in-bottom">CO<span class="flip-n">N</span>NTRA</h1>
+            <h2 class="h3 mb-4 slide-in-bottom delay-100">Entrenamiento Deportivo & Bienestar Integral</h2>
+            <p class="lead mb-5 slide-in-bottom delay-200">Mente sana en cuerpo sano. Juntos más lejos.</p>
+            <a href="#contacto"
+                class="btn btn-primary btn-lg rounded-pill slide-in-bottom delay-300 neon-button">Empieza Hoy</a>
+        </div>
+    </header>
+
+    <!-- Intro/About Section -->
+    <section class="py-5 bg-darker" id="about">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <img src="img/pexels-pixabay-40751.jpg" alt="Entrenamiento al aire libre"
+                        class="img-fluid rounded-4 shadow-lg hover-scale">
+                </div>
+                <div class="col-lg-6 text-white ps-lg-5">
+                    <h2 class="text-uppercase text-neon-green mb-3">Nuestra Filosofía</h2>
+                    <p class="lead text-light-gray">
+                        CONNTRA es más que entrenamiento, es bienestar en todos los aspectos. Nos centramos en lo
+                        deportivo, alimenticio y psicológico.
+                    </p>
+                    <p class="text-light-gray">
+                        Trabajamos de forma individualizada, adaptándonos a ti. Aprovechamos el entorno natural para
+                        llevar el esfuerzo a otro nivel con buen clima y energía positiva.
+                    </p>
+                    <div class="mt-4">
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-check-circle-fill text-neon-blue me-3 fs-4"></i>
+                            <span>Entrenamiento Personalizado</span>
+                        </div>
+                        <div class="d-flex align-items-center mb-3">
+                            <i class="bi bi-check-circle-fill text-neon-blue me-3 fs-4"></i>
+                            <span>Asesoría Nutricional</span>
+                        </div>
+                        <div class="d-flex align-items-center">
+                            <i class="bi bi-check-circle-fill text-neon-blue me-3 fs-4"></i>
+                            <span>Apoyo Motivacional</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Training Section (Gallery) -->
+    <section id="entrenamiento" class="py-5 bg-black">
+        <div class="container">
+            <h2 class="text-center text-white text-uppercase mb-5 section-title">Entrenamiento <span
+                    class="text-neon-green">Funcional & Cardio</span></h2>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="card card-custom h-100 border-0">
+                        <div class="card-img-wrapper">
+                            <img src="img/pexels-anete-lusina-4793234.jpg" class="card-img-top" alt="Cardio">
+                            <div class="card-overlay">
+                                <h4 class="text-white">Cardio Intenso</h4>
+                                <p class="text-white-50">Mejora tu resistencia cardiovascular.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-custom h-100 border-0">
+                        <div class="card-img-wrapper">
+                            <img src="img/pexels-karolina-grabowska-4397841.jpg" class="card-img-top" alt="Fuerza">
+                            <div class="card-overlay">
+                                <h4 class="text-white">Fuerza y Potencia</h4>
+                                <p class="text-white-50">Construye músculo y define tu cuerpo.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card card-custom h-100 border-0">
+                        <div class="card-img-wrapper">
+                            <img src="img/pexels-anete-lusina-4793244.jpg" class="card-img-top" alt="Funcional">
+                            <div class="card-overlay">
+                                <h4 class="text-white">Entrenamiento Funcional</h4>
+                                <p class="text-white-50">Movimientos naturales para la vida diaria.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- 2nd Row for more visuals -->
+                <div class="col-md-6">
+                    <div class="card card-custom h-100 border-0">
+                        <div class="card-img-wrapper">
+                            <img src="img/pexels-rui-dias-1472887.jpg" class="card-img-top" alt="Aire Libre">
+                            <div class="card-overlay">
+                                <h4 class="text-white">Outdoor</h4>
+                                <p class="text-white-50">Entrenamientos al aire libre.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="card card-custom h-100 border-0">
+                        <div class="card-img-wrapper">
+                            <img src="img/pexels-kinkate-421160.jpg" class="card-img-top" alt="Grupo">
+                            <div class="card-overlay">
+                                <h4 class="text-white">Comunidad</h4>
+                                <p class="text-white-50">Entrena en grupo y motívate.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutritional Information Section -->
+    <section id="nutricion" class="py-5 bg-darker">
+        <div class="container">
+            <h2 class="text-center text-white text-uppercase mb-5 section-title">Nutrición <span
+                    class="text-neon-blue">Inteligente</span></h2>
+            <div class="row align-items-center">
+                <div class="col-lg-5 order-lg-2">
+                    <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=800&q=80"
+                        alt="Nutrición Saludable" class="img-fluid rounded-4 shadow-lg mb-4 mb-lg-0">
+                </div>
+                <div class="col-lg-7 order-lg-1 text-white">
+                    <div class="accordion" id="accordionNutrition">
+                        <div class="accordion-item bg-transparent border-neon">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button bg-transparent text-white collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="false"
+                                    aria-controls="collapseOne">
+                                    <i class="bi bi-egg-fried me-2 text-warning"></i> Macronutrientes Esenciales
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse" aria-labelledby="headingOne"
+                                data-bs-parent="#accordionNutrition">
+                                <div class="accordion-body text-light-gray">
+                                    El equilibrio entre Proteínas, Carbohidratos y Grasas es vital. Personalizamos tu
+                                    ingesta según tus objetivos de hipertrofia o pérdida de grasa.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-neon mt-3">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button bg-transparent text-white collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false"
+                                    aria-controls="collapseTwo">
+                                    <i class="bi bi-droplet-fill me-2 text-info"></i> Hidratación Deportiva
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo"
+                                data-bs-parent="#accordionNutrition">
+                                <div class="accordion-body text-light-gray">
+                                    El agua regula tu temperatura corporal y lubrica tus articulaciones. Aprende cuánto
+                                    y cuándo beber para maximizar tu rendimiento.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item bg-transparent border-neon mt-3">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button bg-transparent text-white collapsed" type="button"
+                                    data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false"
+                                    aria-controls="collapseThree">
+                                    <i class="bi bi-alarm-fill me-2 text-danger"></i> Timing Nutricional
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree"
+                                data-bs-parent="#accordionNutrition">
+                                <div class="accordion-body text-light-gray">
+                                    Qué comer antes y después de entrenar es clave para la recuperación y la energía. Te
+                                    guiamos en tus ventanas anabólicas.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Articles Section -->
+    <section id="articulos" class="py-5 bg-black">
+        <div class="container">
+            <h2 class="text-center text-white text-uppercase mb-5 section-title">Artículos <span
+                    class="text-neon-green">Recientes</span></h2>
+            <div class="row">
+                <!-- Art 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 bg-darker text-white border-0 shadow-sm card-article">
+                        <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=600&q=80"
+                            class="card-img-top" alt="Pérdida de Peso">
+                        <div class="card-body">
+                            <h5 class="card-title text-neon-blue">Estrategias de Pérdida de Peso</h5>
+                            <p class="card-text text-light-gray small">Descubre los mitos y verdades sobre quemar grasa
+                                de forma efectiva y sostenible.</p>
+                            <div class="article-content d-none mt-3 text-white-50 small">
+                                <p>La pérdida de peso saludable no se trata de dejar de comer, sino de comer mejor. Un
+                                    déficit calórico moderado, combinado con entrenamiento de fuerza, es la clave para
+                                    perder grasa y mantener músculo. Evita las dietas milagro y enfócate en cambios de
+                                    hábitos a largo plazo, como aumentar el consumo de proteínas y fibra.</p>
+                            </div>
+                            <button class="btn btn-sm btn-outline-neon mt-2 toggle-article">Leer más</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Art 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 bg-darker text-white border-0 shadow-sm card-article">
+                        <img src="https://images.unsplash.com/photo-1599058945522-28d584b6f0ff?auto=format&fit=crop&w=600&q=80"
+                            class="card-img-top" alt="Hipertrofia">
+                        <div class="card-body">
+                            <h5 class="card-title text-neon-blue">Guía de Hipertrofia</h5>
+                            <p class="card-text text-light-gray small">Cómo estructurar tus series y repeticiones para
+                                ganar masa muscular.</p>
+                            <div class="article-content d-none mt-3 text-white-50 small">
+                                <p>Para maximizar la hipertrofia, es crucial el principio de sobrecarga progresiva.
+                                    Intenta aumentar el peso, las repeticiones o mejorar la técnica en cada sesión. El
+                                    rango de repeticiones de 6 a 12 es ideal, pero no olvides la importancia del
+                                    descanso y la nutrición post-entreno para reparar las fibras musculares.</p>
+                            </div>
+                            <button class="btn btn-sm btn-outline-neon mt-2 toggle-article">Leer más</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Art 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 bg-darker text-white border-0 shadow-sm card-article">
+                        <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=600&q=80"
+                            class="card-img-top" alt="Recetas">
+                        <div class="card-body">
+                            <h5 class="card-title text-neon-blue">Recetas Post-Entreno</h5>
+                            <p class="card-text text-light-gray small">5 batidos proteicos caseros para recuperar
+                                energía rápidamente.</p>
+                            <div class="article-content d-none mt-3 text-white-50 small">
+                                <p>Prueba mezclar plátano, avena, proteína en polvo y leche de almendras para un batido
+                                    completo. O si prefieres algo más fresco, combina frutos rojos, yogur griego y
+                                    espinacas. Estos batidos no solo reponen glucógeno, sino que aportan los aminoácidos
+                                    necesarios para la recuperación muscular inmediata.</p>
+                            </div>
+                            <button class="btn btn-sm btn-outline-neon mt-2 toggle-article">Leer más</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Art 4 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 bg-darker text-white border-0 shadow-sm card-article">
+                        <img src="img/pexels-karola-g-4378525.jpg" class="card-img-top" alt="Suplementación">
+                        <div class="card-body">
+                            <h5 class="card-title text-neon-blue">Suplementación Vital</h5>
+                            <p class="card-text text-light-gray small">¿Qué suplementos realmente necesitas para tu
+                                rendimiento?</p>
+                            <div class="article-content d-none mt-3 text-white-50 small">
+                                <p>La creatina monohidratada es uno de los suplementos más estudiados y efectivos para
+                                    mejorar la fuerza y potencia. La proteína de suero es conveniente para llegar a tus
+                                    requerimientos diarios, y la cafeína puede darte ese empujón extra antes de
+                                    entrenar. Recuerda: los suplementos complementan, no sustituyen.</p>
+                            </div>
+                            <button class="btn btn-sm btn-outline-neon mt-2 toggle-article">Leer más</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Art 5 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 bg-darker text-white border-0 shadow-sm card-article">
+                        <img src="img/pexels-cottonbro-7688863.jpg" class="card-img-top" alt="HIIT">
+                        <div class="card-body">
+                            <h5 class="card-title text-neon-blue">Entrenamiento HIIT</h5>
+                            <p class="card-text text-light-gray small">Quema grasa en tiempo récord con intervalos de
+                                alta intensidad.</p>
+                            <div class="article-content d-none mt-3 text-white-50 small">
+                                <p>El HIIT (High Intensity Interval Training) alterna periodos de esfuerzo máximo con
+                                    descansos cortos. Es excelente para mejorar la capacidad cardiovascular y quemar
+                                    calorías incluso después de entrenar (efecto EPOC). Una rutina de 20 minutos puede
+                                    ser tan efectiva como una hora de cardio moderado.</p>
+                            </div>
+                            <button class="btn btn-sm btn-outline-neon mt-2 toggle-article">Leer más</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Art 6 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card h-100 bg-darker text-white border-0 shadow-sm card-article">
+                        <img src="img/pexels-yankrukov-8436587.jpg" class="card-img-top" alt="Yoga">
+                        <div class="card-body">
+                            <h5 class="card-title text-neon-blue">Yoga para Atletas</h5>
+                            <p class="card-text text-light-gray small">Mejora tu flexibilidad y previene lesiones con
+                                estas posturas.</p>
+                            <div class="article-content d-none mt-3 text-white-50 small">
+                                <p>Incorporar el yoga en tu rutina semanal ayuda a liberar la tensión muscular acumulada
+                                    y mejora el rango de movimiento. Posturas como el 'Perro boca abajo' o la 'Paloma'
+                                    son ideales para caderas y espalda. Además, el enfoque en la respiración ayuda a
+                                    gestionar el estrés pre-competición.</p>
+                            </div>
+                            <button class="btn btn-sm btn-outline-neon mt-2 toggle-article">Leer más</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-5 bg-darker position-relative">
+        <div class="container">
+            <h2 class="text-center text-white text-uppercase mb-5 section-title">Únete a <span
+                    class="text-neon-green">CONNTRA</span></h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card bg-glass p-4 border-0">
+                        <form id="contactForm" action="#">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control bg-transparent text-white" id="nombre"
+                                            placeholder="Nombre" required>
+                                        <label for="nombre" class="text-light-gray">Nombre</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="form-floating">
+                                        <input type="text" class="form-control bg-transparent text-white" id="apellido"
+                                            placeholder="Apellido" required>
+                                        <label for="apellido" class="text-light-gray">Apellido</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="mb-3">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control bg-transparent text-white" id="email"
+                                        placeholder="" required>
+                                    <label for="email" class="text-light-gray">name@example.com</label>
+                                </div>
+                            </div>
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <div class="form-floating">
+                                        <input type="tel" class="form-control bg-transparent text-white" id="telefono"
+                                            placeholder="Teléfono" pattern="[0-9]{8}" required>
+                                        <label for="telefono" class="text-light-gray">Teléfono (8 dígitos)</label>
+                                    </div>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <div class="form-floating">
+                                        <input type="number" class="form-control bg-transparent text-white" id="edad"
+                                            placeholder="Edad" min="15" max="90">
+                                        <label for="edad" class="text-light-gray">Edad</label>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Gender -->
+                            <div class="mb-3 text-white">
+                                <label class="form-label d-block text-light-gray mb-2">Género</label>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="gender" id="male" value="male">
+                                    <label class="form-check-label" for="male">Hombre</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="gender" id="female"
+                                        value="female">
+                                    <label class="form-check-label" for="female">Mujer</label>
+                                </div>
+                                <div class="form-check form-check-inline">
+                                    <input class="form-check-input" type="radio" name="gender" id="other" value="other">
+                                    <label class="form-check-label" for="other">Otro</label>
+                                </div>
+                            </div>
+
+                            <div class="mb-4">
+                                <div class="form-floating">
+                                    <textarea class="form-control bg-transparent text-white" placeholder=""
+                                        id="mensaje" style="height: 100px"></textarea>
+                                    <label for="mensaje" class="text-light-gray">Cuéntanos tus objetivos...</label>
+                                </div>
+                            </div>
+
+                            <div class="text-center">
+                                <button type="submit"
+                                    class="btn btn-primary btn-lg px-5 rounded-pill neon-button w-100">ENVIAR</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/59169897818" class="whatsapp-float" target="_blank">
+        <i class="bi bi-whatsapp"></i>
+    </a>
+
+    <!-- Footer -->
+    <footer class="bg-black text-white py-4 border-top border-secondary">
+        <div class="container text-center">
+            <div class="mb-3">
+                <p class="mb-2 fw-bold text-neon-green">SUSCRÍBETE</p>
+                <a href="https://facebook.com" target="_blank" class="text-white me-3 fs-3 hover-neon"><i
+                        class="bi bi-facebook"></i></a>
+                <a href="https://instagram.com" target="_blank" class="text-white me-3 fs-3 hover-neon"><i
+                        class="bi bi-instagram"></i></a>
+                <a href="#" class="text-white fs-3 hover-neon"><i class="bi bi-whatsapp"></i></a>
+            </div>
+            <p class="mb-1 text-uppercase fw-bold"><span>CO<span class="flip-n">N</span>NTRA</span> Entrenamiento
+                Deportivo</p>
+            <p class="small text-white-50">&copy; 2026 Todos los derechos DEV-SCZ.</p>
+            <p class="small text-white-50">Santa Cruz de la Sierra</p>
+        </div>
+    </footer>
+
+    <!-- JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
